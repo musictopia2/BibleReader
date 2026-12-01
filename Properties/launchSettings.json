@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "lan-https": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "launchUrl": "$(StaticSiteLanLaunchUrl)",
+      "applicationUrl": "$(StaticSiteLanApplicationUrl)",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "Kestrel__Certificates__Default__Path": "$(StaticSiteLanCertificatePath)",
+        "Kestrel__Certificates__Default__KeyPath": "$(StaticSiteLanKeyPath)"
+      }
+    }
+  }
+}
