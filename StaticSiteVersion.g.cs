@@ -2,5 +2,5 @@
 namespace BibleReader;
 public static class StaticSiteVersion
 {
-    public const string Version = "11.0";
+    public const string Version = "11.1";
 }

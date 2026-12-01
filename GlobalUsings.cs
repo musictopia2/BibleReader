@@ -10,4 +10,5 @@ global using BasicBlazorLibrary.Helpers;
 global using Microsoft.Extensions.DependencyInjection;
 global using css1 = BasicBlazorLibrary.CssHelpers.AllCssClasses; //so i can have intellisense completely from c# if i want.
 global using BibleReader.Components;
-global using CommonBasicLibraries.BasicDataSettingsAndProcesses; //so i can have access to the exceptions when needed.
+global using CommonBasicLibraries.BasicDataSettingsAndProcesses;
+global using BasicBlazorLibrary.Components.MediaQueries.ParentClasses;
